@@ -57,7 +57,7 @@ Mensagens podem ser enviadas diretamente através de scripts no Mikrotik utiliza
 
 ---
 
-## 🔹 Testando com o MkAuth Simulator
+## 🔹 Testando Simulator
 
 Antes de colocar em produção, utilize o simulador do **MkAuth** para testar suas mensagens:
 
@@ -101,7 +101,7 @@ Todos os resultados retornam apenas dois valores:
 
 ![Tela debug](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/mwsm-debbuger-webadmin.png)
 
-### 1️⃣ Teste de conexão com o MkAuth
+### 1️⃣ Teste de conexão
 Desative e reative o link da API (`Settings > API > MkAuth Link`)
 
 ![Teste conexão MkAuth](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/mwsm-auth-webadmin.png)
@@ -135,7 +135,7 @@ Se esqueceu seu token, siga os passos abaixo:
 3️⃣ Reconecte o WhatsApp e envie novamente a mensagem `token:1234567`.  
 ![Recuperar Token](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/mwsm-stop-webadmin.png)
 
-### Reenviar mensagens com falhas
+### Reenvio de mensagens
 > `Settings > API > Tela 3`  
 Selecione mês e status, clique em **Carregar** e depois no título desejado.  
 ![Reenviar Mensagens](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/mwsm-list-webadmin.png)
