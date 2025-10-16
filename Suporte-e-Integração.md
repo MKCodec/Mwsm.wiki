@@ -142,7 +142,7 @@ Selecione mês e status, clique em **Carregar** e depois no título desejado.
 
 ---
 
-## 🔹 Contribuindo e Obtendo Suporte
+## 🔹 Contribuição e Suporte
 
 O **Mwsm** é um projeto gratuito e de código aberto, mantido com base em doações.  
 Se você deseja apoiar o desenvolvimento contínuo e novas atualizações, considere contribuir:
