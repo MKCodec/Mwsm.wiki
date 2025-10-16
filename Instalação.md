@@ -5,7 +5,7 @@ O processo é **automatizado**, identificando o ambiente e aplicando as configur
 
 ---
 
-## 🔹 Identificando o ambiente de instalação
+## 🔹 Identificando o ambiente
 
 Antes de começar, verifique **onde o Mwsm será instalado**:
 
@@ -14,7 +14,7 @@ Antes de começar, verifique **onde o Mwsm será instalado**:
 
 ---
 
-## 🔹 Instalação direta no MkAuth
+## 🔹 Instalação no MkAuth
 
 Acesse o terminal do MkAuth (via **PuTTY** ou **SSH**) e execute o comando abaixo:
 
@@ -32,7 +32,7 @@ Selecione a opção **1 - Instalar** e aguarde até que o processo seja concluí
 
 ---
 
-## 🔹 Instalação em ambiente externo (Ubuntu/Proxmox)
+## 🔹 Instalação no Ubuntu/Proxmox
 
 Caso o **Mwsm** seja instalado em outro ambiente, execute primeiro o comando de **pré-instalação** no MkAuth:
 
