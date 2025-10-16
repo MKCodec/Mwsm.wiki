@@ -73,7 +73,7 @@ Em seguida, copie os dados de acesso exibidos:
 
 ---
 
-## 🔹 Primeiros passos após a instalação
+## 🔹 Pós-instalação
 
 Ao finalizar a instalação e selecionar a opção **0 (sair)** no menu do instalador, o log do **Mwsm** será iniciado automaticamente.  
 As primeiras linhas indicarão o endereço do servidor:
@@ -92,7 +92,7 @@ pm2 log 0
 
 ---
 
-## 🔹 Acessando o WebAdmin e conectando o WhatsApp
+## 🔹 Conectando o WhatsApp
 
 Com o **IP:porta** identificado, acesse o endereço pelo navegador.  
 O **WebAdmin** será carregado exibindo um **QR Code**.
@@ -121,7 +121,7 @@ token:1234567
 
 ---
 
-## 🔹 Configurando a API no WebAdmin
+## 🔹 Configurando a API
 
 No **WebAdmin**, clique em **Settings**, insira a senha criada e vá até a aba inferior **API**.
 
@@ -139,7 +139,7 @@ E informe também o **domínio** onde seu MkAuth está hospedado (com certificad
 
 ---
 
-## 🔹 Conectando o Mwsm ao MkAuth
+## 🔹 Sincronizando o Mwsm
 
 Acesse no **MkAuth** o caminho:
 
