@@ -106,7 +106,10 @@ Após habilitar o **MkAuth Link (Sync)**, são exibidos **submenus ocultos** ace
 
 ![Configuração de API](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/mwsm-api-one.png)
 
-### 🧭 Tela 2 – Controle de mensagens automáticas
+### 🧭 Controle de mensagens
+
+(Tela 2)
+
 Permite ativar o **Auto-Messages**, que transfere o controle total dos disparos para o Mwsm.  
 Aqui é possível definir:
 
@@ -120,7 +123,10 @@ Aqui é possível definir:
 
 ---
 
-### 💳 Tela 3 – Faturas e cobranças
+### 💳 Faturas e cobranças
+
+(Tela 3)
+
 Lista todas as cobranças com filtros por **status** (Pagas, Abertas, Atrasadas) e **data**.  
 Permite reenviar cobranças ou confirmações de pagamento individualmente.
 
@@ -128,7 +134,10 @@ Permite reenviar cobranças ou confirmações de pagamento individualmente.
 
 ---
 
-### 🕓 Tela 4 – Agenda de disparos
+### 🕓 Agenda de disparos
+
+(Tela 4)
+
 Exibe a **fila de envios futuros**, com detalhes de cada cobrança agendada para disparo.  
 Aqui é possível monitorar e confirmar os próximos envios automáticos.
 
