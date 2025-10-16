@@ -37,7 +37,9 @@ Após a conexão com o WhatsApp:
 
 ---
 
-## ⚙️ Configurações principais (Menu Settings > Options)
+## ⚙️ Configurações principais
+
+ (Menu Settings > Options)
 
 | Campo | Descrição |
 |-------|------------|
@@ -59,7 +61,9 @@ Após a conexão com o WhatsApp:
 
 ---
 
-## 🧠 Funções adicionais (Settings > Extras)
+## 🧠 Funções adicionais
+
+(Settings > Extras)
 
 | Função | Descrição |
 |--------|------------|
@@ -81,7 +85,9 @@ Após a conexão com o WhatsApp:
 
 ---
 
-## ✉️ Envio de mensagens (Menu Run)
+## ✉️ Envio de mensagens
+
+(Menu Run)
 
 O menu **Run** é usado para testes e simulações de disparos.
 
@@ -92,7 +98,9 @@ O menu **Run** é usado para testes e simulações de disparos.
 
 ---
 
-## 🔄 Integração e gerenciamento (Settings > API)
+## 🔄 Integração e gerenciamento
+
+(Settings > API)
 
 Após habilitar o **MkAuth Link (Sync)**, são exibidos **submenus ocultos** acessíveis pelas **setas no canto inferior direito** do painel.
 
