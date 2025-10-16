@@ -32,7 +32,7 @@ Selecione a opção **1 - Instalar** e aguarde até que o processo seja concluí
 
 ---
 
-## 🔹 Instalação no Ubuntu/Proxmox
+## 🔹 Instalação no CT Ubuntu
 
 Caso o **Mwsm** seja instalado em outro ambiente, execute primeiro o comando de **pré-instalação** no MkAuth:
 
