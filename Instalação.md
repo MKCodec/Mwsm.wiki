@@ -129,9 +129,9 @@ No **WebAdmin**, clique em **Settings**, insira a senha criada e vá até a aba 
 
 Na aba **API**, insira os dados copiados anteriormente do MkAuth:
 
-- **TUNEL** → no campo de domínio  
-- **CLIENT** → no campo `Client_Id`  
-- **SECRET** → no campo `Client_Secret`
+- **TUNEL** → no campo de `Tunel`
+- **CLIENT** → no campo `Client`  
+- **SECRET** → no campo `Secret`
 
 E informe também o **domínio** onde seu MkAuth está hospedado (com certificado SSL ativo).
 
