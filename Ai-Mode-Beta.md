@@ -22,7 +22,7 @@ O módulo de IA do **Mwsm** permite que o sistema interaja automaticamente com u
 
 ---
 
-### 💾 Como gravar o token no Mwsm
+### 💾 Inserindo o token
 
 Grave o token diretamente via comando único:
 
@@ -70,7 +70,7 @@ Os modelos estão divididos entre **gratuitos (Free)** e **premium (Pago)**.
 
 ---
 
-#### ⚙️ **FreeRouter (modo automático e seguro)**  
+#### ⚙️ **FreeRouter**  
 O **FreeRouter** é o **modo padrão e mais seguro** do sistema.  
 Ele utiliza o mecanismo interno do **Mwsm** para **rotear automaticamente** entre **modelos gratuitos (Free)** que estejam **ativos e respondendo**.  
 
@@ -86,7 +86,7 @@ Ele utiliza o mecanismo interno do **Mwsm** para **rotear automaticamente** entr
 
 ---
 
-#### 🧩 **Modo por família (exemplo: DeepSeek, Gemini, OpenAI, etc.)**  
+#### 🧩 **Modo Variante**  
 Quando o operador escolhe uma família específica, como `"DeepSeek"`, o Mwsm testa **todas as variações daquela família** até encontrar uma funcional.  
 
 - Se nenhuma versão responder, é retornado o erro:
@@ -286,7 +286,7 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET timezone = 'PR' WHERE id = 1;"
 
 ---
 
-## 🧩 Aprendizado Local (`INTELIGENCE`)  
+## 🧩 Aprendizado Local
 
 Armazena o aprendizado local (somente ativo com `aimode = 2`).  
 
@@ -304,7 +304,7 @@ sqlite3 /var/api/Mwsm/mwsm.db "DELETE FROM inteligence WHERE question LIKE '%sen
 
 ---
 
-## 💬 Palavras-chave (`KEYWORDS`)  
+## 💬 Palavras-chave  
 
 Define as palavras que identificam temas relevantes para resposta da IA.  
 
@@ -326,7 +326,7 @@ sqlite3 /var/api/Mwsm/mwsm.db "INSERT INTO keywords (filter) VALUES ('roteador')
 
 ---
 
-## 👋 Cumprimentos (`GREETINGS`)  
+## 👋 Cumprimentos
 
 Contém as palavras reconhecidas como cumprimentos automáticos.  
 
@@ -348,7 +348,7 @@ sqlite3 /var/api/Mwsm/mwsm.db "INSERT INTO greetings (word) VALUES ('boa madruga
 
 ---
 
-## ⚙️ Servidor de Embeddings (`mwsm.py`)  
+## ⚙️ Servidor de Embeddings
 
 O componente Python roda localmente e responde em:  
 ```
