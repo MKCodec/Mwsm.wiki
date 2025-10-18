@@ -10,7 +10,7 @@ Após a instalação e sincronização com o MkAuth, o próximo passo é configu
 ## 🧩 Acesso inicial
 
 1. Ao abrir o navegador e acessar o IP:PORTA, o **WebAdmin** exibirá um **QR Code**.
-2. No WhatsApp do celular, toque nos **três pontos** → **Dispositivos conectados** → **Conectar dispositivo** e escaneie o QR Code.
+2. No WhatsApp toque nos **três pontos** → **Dispositivos conectados** → **Conectar dispositivo** e escaneie o QR Code.
 
 ![QR Code de conexão](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/mwsm-qr.png)
 
