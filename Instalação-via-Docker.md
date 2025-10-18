@@ -12,7 +12,7 @@ A imagem oficial é publicada automaticamente a cada atualização no repositór
 
 ---
 
-### 🔹 Baixando e iniciando o container
+### 🔹 Instalando o Mwsm
 
 Execute os comandos abaixo no terminal:
 
@@ -34,7 +34,7 @@ Esses comandos farão o seguinte:
 
 Você pode acompanhar o funcionamento do Mwsm de **duas maneiras**:
 
-#### 🧩 Opção 1 — Logs via Docker
+#### 🧩 Logs via Docker
 
 ```bash
 docker logs -f mwsm
@@ -48,7 +48,7 @@ Server Running on *172.17.0.2:8000
 > Bot-Mwsm : Authenticated Successfully!
 ```
 
-#### ⚙️ Opção 2 — Logs via PM2 (dentro do container)
+#### ⚙️ Logs via PM2
 
 O **PM2** gerencia os processos internos do Mwsm (Node.js e Flask).  
 Para visualizar os logs diretamente pelo PM2, entre no container:
@@ -89,7 +89,7 @@ exit
 
 ---
 
-### 🔹 Parar, iniciar e remover o container
+### 🔹 Manutenção do Mwsm
 
 | Ação | Comando |
 |------|----------|
@@ -100,7 +100,7 @@ exit
 
 ---
 
-### 🔹 Atualizando para uma nova versão
+### 🔹 Atualizando o Mwsm
 
 Para atualizar o **Mwsm** dentro do Docker:
 
