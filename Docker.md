@@ -12,6 +12,13 @@ A imagem oficial é publicada automaticamente a cada atualização no repositór
 
 ---
 
+Execute primeiro o comando de **pré-instalação** direto no MkAuth:
+
+```bash
+cd ~ && sudo wget https://raw.githubusercontent.com/MKCodec/MkAuth-API/main/titulo.api -O /opt/mk-auth/api/titulo.api
+```
+---
+
 ### 🔹 Instalando o Mwsm
 
 Execute os comandos abaixo no terminal:
