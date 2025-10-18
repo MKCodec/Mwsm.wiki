@@ -4,7 +4,7 @@ O módulo de IA do **Mwsm** permite que o sistema interaja automaticamente com u
 
 ---
 
-## 🚧 MODO BETA TEST — Ativação da IA
+## 🚧 Ativação da IA
 
 > ⚠️ **Atenção:**  
 > Para utilizar o **modo de IA (Beta Test)**, é **obrigatório** criar um **token de acesso no [OpenRouter](https://openrouter.ai/)**.  
