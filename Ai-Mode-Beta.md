@@ -34,7 +34,7 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET keygen = 'sk-or-v1-SEU_TOKEN_A
 
 ---
 
-## ⚙️ Configurações da IA (`OPTIONS`)
+## ⚙️ Configurações da IA
 
 ---
 
