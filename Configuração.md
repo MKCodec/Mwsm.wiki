@@ -150,4 +150,4 @@ Aqui é possível monitorar e confirmar os próximos envios automáticos.
 Com todas as opções configuradas, o **Mwsm** passa a gerenciar automaticamente os envios, sincronizações e respostas.  
 A integração com o MkAuth é contínua, garantindo controle total sobre notificações, cobranças e comunicações com os clientes.
 
-✅ **Dica:** Sempre mantenha as opções **Sync** e **Update** habilitadas para garantir o melhor desempenho e estabilidade do sistema.
+✅ **Dica:** Sempre mantenha as opções **Sync** e **Update** habilitadas para garantir melhor desempenho do sistema.
