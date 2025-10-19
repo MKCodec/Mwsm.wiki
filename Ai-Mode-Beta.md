@@ -39,7 +39,7 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET keygen = 'SEU_TOKEN_AQUI' WHER
 ---
 
 ### ⚙️ `aimode`  
-**Valor padrão:** `1`  
+**Valor padrão:** `2`  
 **Descrição:** Define o modo de operação da IA:  
 - `0` = apenas nuvem (OpenRouter)  
 - `1` = apenas local (sem aprendizado)  
