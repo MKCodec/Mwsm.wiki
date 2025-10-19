@@ -52,17 +52,6 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET aimode = 2 WHERE id = 1;" ".ex
 
 ---
 
-### 🔑 `keygen`  
-**Valor padrão:** *(vazio)*  
-**Descrição:** Token da API do OpenRouter, necessário para ativar o modo IA Beta.  
-
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET keygen = 'sk-or-v1-SEU_TOKEN' WHERE id = 1;" ".exit"
-```
-
----
-
 ### 🧠 `engine`  
 **Valor padrão:** `"freerouter"`  
 **Descrição:** Define qual modelo de IA será utilizado para processar respostas automáticas e interações com usuários.  
