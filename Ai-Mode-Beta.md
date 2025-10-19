@@ -27,7 +27,7 @@ O módulo de IA do **Mwsm** permite que o sistema interaja automaticamente com u
 Grave o token diretamente via comando único:
 
 ```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET keygen = 'sk-or-v1-SEU_TOKEN_AQUI' WHERE id = 1;" ".exit"
+sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET keygen = 'SEU_TOKEN_AQUI' WHERE id = 1;" ".exit"
 ```
 
 > ✅ **Dica:** A IA Beta Test só funcionará se o token estiver ativo e válido.
