@@ -54,7 +54,7 @@ O gerenciador detectará o ambiente automaticamente e aplicará as configuraçõ
 
 Se preferir utilizar o Docker, acesse o guia completo de instalação no link abaixo:
 
-👉 [Instalação do Mwsm com Docker](https://github.com/MKCodec/Mwsm/wiki/Instala%C3%A7%C3%A3o-via-Docker) 🐳
+👉 [Instalação do Mwsm com Docker](https://github.com/MKCodec/Mwsm/wiki/Docker) 🐳
 
 ---
 
