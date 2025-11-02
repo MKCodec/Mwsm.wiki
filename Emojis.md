@@ -1,4 +1,4 @@
-# 📱 Guia de Utilização de Emojis no Mwsm
+# 📱 Utilização de Emojis
 
 O **Mwsm** oferece suporte completo ao envio de emojis em mensagens WhatsApp, tanto manualmente quanto utilizando as ferramentas integradas do próprio sistema.  
 Este guia explica como inserir emojis, usar o seletor visual e visualizar os códigos disponíveis.
