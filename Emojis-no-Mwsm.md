@@ -5,7 +5,7 @@ Este guia explica como inserir emojis, usar o seletor visual e visualizar os có
 
 ---
 
-## 🧩 Inserindo Emojis Manualmente
+## 🧩 Inserindo Manualmente
 
 Você pode adicionar emojis diretamente no campo de mensagem digitando o **código curto** correspondente.  
 Por exemplo:
@@ -29,7 +29,7 @@ Ambos os formatos serão automaticamente convertidos pelo sistema para o emoji c
 
 ---
 
-## 🎨 Utilizando o Seletor de Emojis do Sistema
+## 🎨 Inserindo Sistemicamente
 
 O **Mwsm** também possui um **seletor de emojis visual**, facilitando a inserção rápida e intuitiva.  
 Para utilizá-lo:
