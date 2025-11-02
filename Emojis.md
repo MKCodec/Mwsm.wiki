@@ -29,7 +29,7 @@ Ambos os formatos serão automaticamente convertidos pelo sistema para o emoji c
 
 ---
 
-## 🎨 Inserindo Sistemicamente
+## 🎨 Inserindo pelo Mwsm
 
 O **Mwsm** também possui um **seletor de emojis visual**, facilitando a inserção rápida e intuitiva.  
 Para utilizá-lo:
