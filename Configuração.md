@@ -80,6 +80,8 @@ Após a conexão com o WhatsApp:
 | **Debugger** | Exibe mensagens de depuração via CLI (PuTTY) para análise de erros. |
 | **Protect** | Exige senha para envio de mensagens via Mikrotik ou MkAuth (evita disparos não autorizados). |
 | **Status** | Mostra em tempo real o processamento da agenda via CLI. |
+| **Reboot** | Reinicia a API Automaticamente todos os dias as 3:00AM. |
+| **STName** | Envia as Mensagens com identificação do cliente pelo Nome Resumido do cadastro do MkAuth. |
 
 ![Tela Settings > Extras](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/mwsm-settings-extras.png)
 
