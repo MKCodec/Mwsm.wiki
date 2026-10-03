@@ -55,7 +55,7 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET aimode = 2 WHERE id = 1;" ".ex
 
 ---
 
-#### 🟣 **IA's Suportadas**  
+#### 🟣 **Modelos**  
 - **OpenAI** — 4 variações  
   - `openai/gpt-4o:premium`  
   - `openai/gpt-4o-mini:premium`  
