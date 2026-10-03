@@ -36,8 +36,6 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET keygen = 'SEU_TOKEN_AQUI' WHER
 
 ## ⚙️ Configurações da IA
 
----
-
 ### ⚙️ `aimode`  
 **Valor padrão:** `2`  
 **Descrição:** Define o modo de operação da IA:  
@@ -53,81 +51,11 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET aimode = 2 WHERE id = 1;" ".ex
 ---
 
 ### 🧠 `engine`  
-**Valor padrão:** `"freerouter"`  
-**Descrição:** Define qual modelo de IA será utilizado para processar respostas automáticas e interações com usuários.  
-Os modelos estão divididos entre **gratuitos (Free)** e **premium (Pago)**.  
+**Descrição:** Define qual modelo de IA será utilizado para processar respostas automáticas e interações com usuários.**.  
 
 ---
 
-#### ⚙️ **FreeRouter**  
-O **FreeRouter** é o **modo padrão e mais seguro** do sistema.  
-Ele utiliza o mecanismo interno do **Mwsm** para **rotear automaticamente** entre **modelos gratuitos (Free)** que estejam **ativos e respondendo**.  
-
-- O FreeRouter **não utiliza modelos Premium (level = 1)**.  
-- Quando uma IA gratuita falha, ele **testa outras IAs free disponíveis** até obter uma resposta funcional.  
-- Se nenhuma IA gratuita responder, o sistema retorna um erro controlado:  
-  ```
-  ⚠️ Erro: IA fora (todas as IAs gratuitas indisponíveis)
-  ```  
-- Ideal para **modo Beta Test**, **ambientes sem crédito**, ou quando se deseja **garantir disponibilidade gratuita**.  
-
-> 💡 **Recomendado:** Utilize `"freerouter"` sempre que quiser estabilidade sem depender de tokens premium.
-
----
-
-#### 🧩 **Modo Variante**  
-Quando o operador escolhe uma família específica, como `"DeepSeek"`, o Mwsm testa **todas as variações daquela família** até encontrar uma funcional.  
-
-- Se nenhuma versão responder, é retornado o erro:
-  ```
-  ⚠️ Erro: IA fora (todas as variantes indisponíveis)
-  ```
-- Esse modo é útil para **focar em um grupo de modelos específicos**, mas pode reduzir a disponibilidade.
-
-> ⚠️ **Atenção:** ao escolher uma família específica, o sistema **não alterna entre famílias**; o fallback ocorre apenas dentro do mesmo grupo.  
-> O **FreeRouter**, por outro lado, **alterna entre qualquer IA gratuita compatível**, oferecendo maior confiabilidade.
-
----
-
-#### 🟢 **Free (gratuitos)**  
-- **DeepSeek** — 4 variações  
-  - `deepseek/deepseek-chat-v3.1:free`  
-  - `deepseek/deepseek-r1-0528:free`  
-  - `deepseek/deepseek-r1-distill-llama-70b:free`  
-  - `deepseek/deepseek-chat-v3-0324:free`  
-
-- **Mistral** — 2 variações  
-  - `mistralai/mistral-small-3.2-24b:free`  
-  - `mistralai/mistral-nemo:free`  
-
-- **Llama** — 2 variações  
-  - `meta-llama/llama-3.1-8b-instruct:free`  
-  - `meta-llama/llama-3.2-1b-instruct:free`  
-
-- **Gemini** — 2 variações  
-  - `google/gemini-1.5-flash-8b:free`  
-  - `google/gemini-1.5-pro:free`  
-
-- **Qwen** — 2 variações  
-  - `qwen/qwen2.5-7b-instruct:free`  
-  - `qwen/qwen2.5-coder-7b-instruct:free`  
-
-- **MoonshotAI** — 2 variações  
-  - `moonshotai/moonlight-8b:free`  
-  - `moonshotai/moonlight-1.5:free`  
-
-- **NVIDIA** — 1 variação  
-  - `nvidia/nemotron-4-340b-instruct:free`  
-
-- **Meta** — 1 variação  
-  - `meta/meta-embeddings-text:free`  
-
-- **Anthropic** — 1 variação  
-  - `anthropic/claude-3.5-haiku:free`  
-
----
-
-#### 🟣 **Premium (pagos)**  
+#### 🟣 **IA's Suportadas**  
 - **OpenAI** — 4 variações  
   - `openai/gpt-4o:premium`  
   - `openai/gpt-4o-mini:premium`  
