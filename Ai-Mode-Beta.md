@@ -29,7 +29,24 @@ Insira o Token gerado no campo Token OpenRouter
 
 ![Menu do instalador](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/token_AIMenu.png)
 
-> ✅ **Dica:** A IA Beta Test só funcionará se o token estiver ativo e válido.
+
+| Campo | Descrição |
+|-------|------------|
+| **Token OpenRouter** | Chave de acesso ao servidor do OpenRouter. |
+| **Artificial Intelligence** | Modelos de IA's Disponiveis. |
+| **Mode** | Modo de Funcionamento da Inteligência da IA. |
+| **Port** | Porta usada pelo serviço de aprendizado. |
+| **UF** | Timezone utilizado pela IA. |
+| **Prompt** | Comando para controlar o funcionamento da IA. |
+| **Threshold** | Controle de Similaridade do aprendizado Local. |
+| **Timeout** | Tempo de espera antes de descartar uma pergunta. |
+| **Knowledge** | Maximo de registros permitidos no aprendizado local. |
+| **Balance** | Saldo para utilização da IA no OpenRouter. |
+| **Input** | Custo por pergunta da IA selecionada em `Artificial Intelligence`. |
+| **Output** | Custo por resposta da IA selecionada em `Artificial Intelligence`. |
+| **Brain** | Quantidade de registros gravados no aprendizado local. |
+
+> ✅ **Dica:** A IA Beta Test só funcionará se o token estiver ativo e válido porem mesmo sem créditos vc consegue puxar faturas via Whatsapp.
 
 ---
 
