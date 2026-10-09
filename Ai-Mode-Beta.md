@@ -23,12 +23,11 @@ O módulo de IA do **Mwsm** permite que o sistema interaja automaticamente com u
 ---
 
 ### 💾 Inserindo o token
+> **Menu:** Settings → AI Mode → TOKEN OPENROUTER
 
-Grave o token diretamente via comando único:
+Insira o Token gerado no campo Token OpenRouter
 
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET keygen = 'SEU_TOKEN_AQUI' WHERE id = 1;" ".exit"
-```
+![Menu do instalador](https://raw.githubusercontent.com/MKCodec/Mwsm/main/img/token_AIMenu.png)
 
 > ✅ **Dica:** A IA Beta Test só funcionará se o token estiver ativo e válido.
 
@@ -36,152 +35,74 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET keygen = 'SEU_TOKEN_AQUI' WHER
 
 ## ⚙️ Configurações da IA
 
-### ⚙️ `aimode`  
-**Valor padrão:** `2`  
+### ⚙️ `Mode`  
+**Sugestão:** `Hybrid`  
 **Descrição:** Define o modo de operação da IA:  
-- `0` = apenas nuvem (OpenRouter)  
-- `1` = apenas local (sem aprendizado)  
-- `2` = híbrido (usa nuvem + aprendizado local)  
+- `Cloud` = apenas nuvem (OpenRouter)  
+- `Brain` = apenas local (sem aprendizado)  
+- `Hybrid` = híbrido (usa nuvem + aprendizado local)  
 
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET aimode = 2 WHERE id = 1;" ".exit"
-```
 
 ---
 
-### 🧠 `engine`  
+### 🧠 `Artificial intelligence`  
 **Descrição:** Define qual modelo de IA será utilizado para processar respostas automáticas e interações com usuários.**.  
 
 ---
 
 #### 🟣 **Modelos**  
-- **OpenAI** — 4 variações  
-  - `openai/gpt-4o:premium`  
-  - `openai/gpt-4o-mini:premium`  
-  - `openai/gpt-4-turbo:premium`  
-  - `openai/gpt-5:premium`  
+  - `Gemini Flash`
+  - `GPT Mini`
+  - `DeepSeek Chat`
+  - `Claude Haiku`
+  - `Mistral Small`
+  - `Llama Instruct`
+  - `Grok`
+  - `Qwen Instruct`
+  - `Perplexity Sonar`
+  - `Amazon Nova Micro` <- menor custo/beneficio
 
-- **Anthropic** — 3 variações  
-  - `anthropic/claude-3.5-sonnet:premium`  
-  - `anthropic/claude-3-opus:premium`  
-  - `anthropic/claude-3.7-sonnet:premium`  
-- **xAI** — 2 variações  
-  - `xai/grok-3:premium`  
-  - `xai/grok-4:premium`  
+**Obs:** Ao navegar entre as opções, note que os campos Imput e Output mudam, esse é o custo por milhão de tokens, onde cada token equivale a 2/3 letras.  
 
-- **Mistral** — 2 variações  
-  - `mistralai/mistral-large-2411:premium`  
-  - `mistralai/mixtral-8x22b:premium`  
-
-- **DeepSeek** — 2 variações  
-  - `deepseek/deepseek-r1-distill-qwen-32b:premium`  
-  - `deepseek/deepseek-v3.2-exp:premium`  
-
-- **Gemini** — 4 variações  
-  - `google/gemini-2.5-pro:premium`  
-  - `google/gemini-2.5-flash:premium`  
-  - `google/gemini-2.5-flash-lite:premium`  
-  - `google/gemini-2.5-flash-image:premium`  
-
-- **Meta** — 2 variações  
-  - `meta-llama/llama-4-maverick:premium`  
-  - `meta-llama/llama-3.1-405b-instruct:premium`  
-
-- **Qwen** — 3 variações  
-  - `qwen/qwen3-max:premium`  
-  - `qwen/qwen3-vl-23b:premium`  
-  - `qwen/qwen3.5-coder-32b:premium`  
-
-- **Amazon** — 1 variação  
-  - `amazon/nova-pro-1.0:premium`  
-
-- **Microsoft** — 1 variação  
-  - `microsoft/wizardlm-8x22b:premium`  
-
-- **Perplexity** — 2 variações  
-  - `perplexity/sonar:premium`  
-  - `perplexity/sonar-pro:premium`  
-
-- **Mistral (extra)** — 1 variação  
-  - `mistralai/codestral-phi-4:premium`
+**Balance:** `"Seu saldo na OpenRouter"`  
+**Imput:** `"Valor de cada milhão de tokens utilizados na pergunta"`  
+**OutPut:** `"Valor de cada milhão de tokens utilizados na resposta"`   
 
 ---
 
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET engine = 'freerouter' WHERE id = 1;" ".exit"
-```
-
----
-
-### 🎯 `threshold`  
+### 🎯 `Threshold`  
 **Valor padrão:** `0.75`  
 **Descrição:** Define o grau mínimo de similaridade entre perguntas para considerar uma resposta local. (Recomendado entre 0.5 e 0.9.)  
 
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET threshold = 0.8 WHERE id = 1;" ".exit"
-```
+---
+
+### 💬 `Prompt`  
+**Valor padrão:** `"Você é um atendente de suporte técnico de um provedor de internet."`  
+**Descrição:** Comando enviado à IA em todas as requisições.  
+
 
 ---
 
-### 💬 `prompt`  
-**Valor padrão:** `"Você é um assistente do provedor..."`  
-**Descrição:** Mensagem inicial enviada à IA em todas as requisições.  
-
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET prompt = 'Você é o assistente virtual do provedor.' WHERE id = 1;" ".exit"
-```
-
----
-
-### ⏱️ `aitimeout`  
-**Valor padrão:** `15000 (ms)`  
+### ⏱️ `Timeout`  
+**Valor padrão:** `15`  
 **Descrição:** Tempo máximo de espera pela resposta do OpenRouter.  
 
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET aitimeout = 30000 WHERE id = 1;" ".exit"
-```
 
 ---
 
-### 🔁 `aimaxattempts`  
-**Valor padrão:** `3`  
-**Descrição:** Número máximo de tentativas com modelos diferentes em caso de falha.  
-
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET aimaxattempts = 5 WHERE id = 1;" ".exit"
-```
-
----
-
-### 📚 `maxknowledge`  
-**Valor padrão:** `1000`  
+### 📚 `Knowledge`  
+**Valor padrão:** `1` <- equivalente a 1 mil
 **Descrição:** Limite máximo de registros de aprendizado armazenados localmente.  
 
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET maxknowledge = 2000 WHERE id = 1;" ".exit"
-```
-
 ---
 
-### 🌐 `mwsmhost`  
-**Valor padrão:** `127.0.0.1`  
+### 🌐 `Server`  
+**Valor padrão:** `127.0.0.1` <- Opção Oculta 
 **Descrição:** Host do servidor de embeddings (Python).  
 
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET mwsmhost = '127.0.0.1' WHERE id = 1;" ".exit"
-```
-
 ---
 
-### 🔌 `mwsmport`  
+### 🔌 `Port`  
 **Valor padrão:** `5005`  
 **Descrição:** Porta usada pelo servidor Python de embeddings.  
 
@@ -192,20 +113,14 @@ sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET mwsmport = 5005 WHERE id = 1;"
 
 ---
 
-### 🕒 `timezone`  
-**Valor padrão:** `"SP"`  
+### 🕒 `Timezone - UF`  
 **Descrição:** UF usada para ajustar saudações dinâmicas (bom dia/tarde/noite).  
-
-**Alterar via SQLite:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET timezone = 'PR' WHERE id = 1;" ".exit"
-```
 
 ---
 
-## 🧩 Aprendizado Local
+## 🧩 Brain - Aprendizado Local
 
-Armazena o aprendizado local (somente ativo com `aimode = 2`).  
+Armazena o aprendizado local (somente ativo com `Hybrid`).  
 
 **Campos principais:**  
 - `question` → pergunta feita pelo usuário  
@@ -215,9 +130,7 @@ Armazena o aprendizado local (somente ativo com `aimode = 2`).
 - `source` → `"local"` ou `"cloud"`  
 
 **Excluir aprendizado específico:**  
-```bash
-sqlite3 /var/api/Mwsm/mwsm.db "DELETE FROM inteligence WHERE question LIKE '%senha%';" ".exit"
-```
+`Clique na lixeira na Opção Brain`
 
 ---
 
@@ -265,6 +178,26 @@ sqlite3 /var/api/Mwsm/mwsm.db "INSERT INTO greetings (word) VALUES ('boa madruga
 
 ---
 
+## 👋 Agradecimentos
+
+Contém as palavras reconhecidas como agradecimentos automáticos.  
+
+**Valores padrão:**  
+```
+ok
+obrigado
+certo
+```
+
+> ⚠️ **Somente leitura:** O código apenas lê via SELECT, sem executar INSERT, UPDATE ou DELETE.  
+
+**Adicionar novo cumprimento manualmente:**  
+```bash
+sqlite3 /var/api/Mwsm/mwsm.db "INSERT INTO endofdiscussion (word) VALUES ('positivo');" ".exit"
+```
+
+---
+
 ## ⚙️ Servidor de Embeddings
 
 O componente Python roda localmente e responde em:  
@@ -286,14 +219,4 @@ Ele usa o modelo `all-MiniLM-L6-v2` da Sentence Transformers, responsável por c
 2. **Gerar embedding manualmente:**  
    ```bash
    curl -X POST -H "Content-Type: application/json" -d '{"text":"teste"}' http://127.0.0.1:5005/embed
-   ```
-
-3. **Ativar aprendizado local (modo híbrido):**  
-   ```bash
-   sqlite3 /var/api/Mwsm/mwsm.db "UPDATE options SET aimode = 2 WHERE id = 1;" ".exit"
-   ```
-
-4. **Limpar todo o aprendizado armazenado:**  
-   ```bash
-   sqlite3 /var/api/Mwsm/mwsm.db "DELETE FROM inteligence;" ".exit"
    ```
